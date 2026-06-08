@@ -42,7 +42,6 @@ def knn_predict(Xs, ys, new_point, k=3):
     return prediction
 
 
-# 1. Дані
 Xs = [
     [9, 1], [8, 2], [9, 2], [7, 3],
     [4, 8], [3, 9], [5, 7], [4, 9],
@@ -54,7 +53,6 @@ ys = [
     "cappuccino", "cappuccino", "cappuccino", "cappuccino"
 ]
 
-# 2. Функції 
 def euclidean_distance(point1, point2):
     dx = point1[0] - point2[0]
     dy = point1[1] - point2[1]
@@ -78,7 +76,6 @@ def knn_predict(Xs, ys, new_point, k=3):
     neighbors = get_neighbors(Xs, ys, new_point, k)
     return majority_vote(neighbors)
 
-# 3. Тестування
 test_points = [
     ([8, 1], "очікувано близько до espresso"),
     ([4, 8], "очікувано близько до sweet_latte"),
